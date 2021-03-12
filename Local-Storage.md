@@ -41,6 +41,11 @@ Local storage enabled:
 
 * Use cookies instead of local storage
 * IndexedDB 
+
+From MDN Docs:
+
+`IndexedDB is a low-level API for client-side storage of significant amounts of structured data, including files/blobs. This API uses indexes to enable high-performance searches of this data`
+
 * Server side session
 
 ## Sources
