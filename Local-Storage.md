@@ -35,10 +35,14 @@ Local storage enabled:
 
 ![WhatsApp Image 2021-03-12 at 15 23 26](https://user-images.githubusercontent.com/43675725/110952937-16996380-8347-11eb-88c2-9990aaa73a72.jpeg)
 
-## Possible solutions
+## Possible solutions/alternatives
+
+* Use cookies instead of local storage
+* IndexedDB 
+* Server side session
 
 ## Sources
 
 * [How to disable local storage](https://stackoverflow.com/questions/26550770/html5-can-session-storage-local-storage-be-disabled-and-cookies-enabled/31164410)
-* [There is no simple solution for local storage](https://hacks.mozilla.org/2012/03/there-is-no-simple-solution-for-local-storage/)
+* [Please stop using local storage](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
 * [Local storage - Javascript guide](https://blog.logrocket.com/localstorage-javascript-complete-guide/)
