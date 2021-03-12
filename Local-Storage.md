@@ -48,3 +48,4 @@ Local storage enabled:
 * [How to disable local storage](https://stackoverflow.com/questions/26550770/html5-can-session-storage-local-storage-be-disabled-and-cookies-enabled/31164410)
 * [Please stop using local storage](https://dev.to/rdegges/please-stop-using-local-storage-1i04)
 * [Local storage - Javascript guide](https://blog.logrocket.com/localstorage-javascript-complete-guide/)
+* [IndexedDB - MDN Docs](https://developer.mozilla.org/nl/docs/Web/API/IndexedDB_API)
